@@ -94,9 +94,9 @@ To run this test case, follow these steps at a terminal command line:
 
 ### Results
 
-The figure below compares the skin friction results obtained by the B-C transition model to the experimental data. The figure also includes the numerical results of two-equation γ – Reθ transition model of Menter et al. [3] and one-equation γ transition model of Menter et al. [4].
+The figure below compares the skin friction results obtained by the B-C transition model to the experimental data. 
 
-![SK_Cf_Rex](https://github.com/sametcaka/SU2_wiki_images/blob/master/images/SK_Cf_Rex.png)
+![SK_Cf_Rex](https://github.com/sametcaka/SU2_wiki_images/blob/master/images/Cf_Rex_SK.png)
 
 Figure (2): Comparison of the skin friction coefficients for Schubauer&Klebanoff case
 
@@ -111,8 +111,4 @@ By changing the freestream velocity and turbulence intensity options in the conf
 [1] Schubauer, G. B., and Klebanoff, P. S., 1955, "Contribution on the Mechanics of Boundary Layer Transition," NACA Technical Note No. TN-3489.
 
 [2] Cakmakcioglu, S. C., Bas, O., and Kaynak, U., “A Novel Correlation-Based Algebraic Transition Model,” ASME J. Fluid Eng., (Under Review, Submitted on Aug 26th, 2016) 
-
-[3] Menter, F. R., Langtry R. B., Likki, S. R., Suzen, Y. B., Huang, P. G., and Völker, S., 2004, "A Correlation Based Transition Model Using Local Variables: Part I – Model Formulation," ASME Paper No. GT2004-53452.
-
-[4] Menter, F. R., Smirnov, P. E., Liu, T., and Avancha, R., 2015, "A One-Equation Local Correlation Based Transition Model," Flow Turbulence Combust., 95(4), pp. 583-619.
 
