@@ -110,5 +110,5 @@ By changing the freestream velocity and turbulence intensity options in the conf
 
 [1] Schubauer, G. B., and Klebanoff, P. S., 1955, "Contribution on the Mechanics of Boundary Layer Transition," NACA Technical Note No. TN-3489.
 
-[2] Cakmakcioglu, S. C., Bas, O., and Kaynak, U., “A Novel Correlation-Based Algebraic Transition Model,” ASME J. Fluid Eng., (Under Review, Submitted on Aug 26th, 2016) 
+[2] Cakmakcioglu, S. C., Bas, O., and Kaynak, U., “A Novel Correlation-Based Algebraic Transition Model,” (Under Review)
 
