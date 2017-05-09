@@ -127,6 +127,8 @@ To run this test case, follow these steps at a terminal command line:
  3. SU2 will print the combined objective function value and norm of the gradient at each major iteration of the optimizer. While the optimization is running, the progress of each step can be tracked by backgrounding the job or opening another terminal and examining log files in DESIGNS/ subdirectories that are created during this process. 
  4. The optimization history file (history_project.dat) can be visualized in ParaView or Tecplot. 
 
+By default the continuous adjoint method is used to calculate the gradients. 
+
 ### Results
 
 The following images show some results for the supersonic wedge multi-objective optimization problem.
