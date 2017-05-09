@@ -5,7 +5,7 @@ Upon completing this tutorial, the user will be familiar with setting up and run
 - Constraints as penalty functions
 - Combining objectives in the adjoint evaluation.
 
-The intent of this tutorial is to introduce multi-objective, single-point optimization and explain how this can be implemented using SU2. This tutorial uses the same geometry and flow conditions as described in the [[inviscid supersonic wedge tutorial problem description](Inviscid Supersonic Wedge#problem-setup)].
+The intent of this tutorial is to introduce multi-objective, single-point optimization and explain how this can be implemented using SU2. This tutorial uses the same geometry and flow conditions as described in the [inviscid supersonic wedge tutorial problem description](Inviscid Supersonic Wedge#problem-setup).
 
 ## Resources
 
