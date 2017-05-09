@@ -130,7 +130,7 @@ To run this test case, follow these steps at a terminal command line:
 ### Results
 
 The following images show some results for the supersonic wedge multi-objective optimization problem.
-After 9 major iterations the value of the combined objective, which adds a penalty on the total pressure to the value of the drag evaluated on the lower surface of the volume, is seen to approach a constant value. The dashed lines indicate minor iterations taken in between major iterations of the optimizer.
+After 7 major iterations, and 9 total iterations, the value of the combined objective, which adds a penalty on the total pressure to the value of the drag evaluated on the lower surface of the volume, is seen to approach a constant value. The dashed lines indicate minor iterations taken in between major iterations of the optimizer.
 
 ![Combined Objective History](http://su2.stanford.edu/github_wiki/Combo.png)
 
