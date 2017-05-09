@@ -145,4 +145,6 @@ Note that the 'Cd_lower' value is plotted rather than 'DRAG' because the latter 
 The geometry change to the wedge can be seen in the following figure. The shock structure of the flow has changed in order to approach the constraint and lower the total pressure at the outflow.
 ![Geometry Change](http://su2.stanford.edu/github_wiki/Multiobj_flowcompare.png)
 
+Further iterations are possible, and can be run by modifying the OPT_ITERATIONS settings to a higher iteration number.
+
 
