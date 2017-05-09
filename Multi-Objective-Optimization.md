@@ -65,10 +65,15 @@ To run this test case, follow these steps at a terminal command line:
 
 The following images show some results for the supersonic wedge multi-objective optimization problem.
 After 8 major iterations the value of the combined objective, which adds a penalty on the total pressure to the value of the drag evaluated on the lower surface of the volume, is seen to approach a constant value. The dashed lines indicate minor iterations taken in between major iterations of the optimizer.
+
 ![Combined Objective History](http://su2.stanford.edu/github_wiki/Combo.png)
+
 Investigating the history of the total pressure, we can see that the total pressure could have obtained a lower value if the constraint had not been present, and that the drag value oscillates about the specified constraint.  
+
 ![Total Pressure History](http://su2.stanford.edu/github_wiki/Multiobj_Pt.png)
+
 ![Lower Surface Drag History](http://su2.stanford.edu/github_wiki/Multiobj_CD.png)
+
 Note that the 'Cd_lower' value is plotted rather than 'DRAG' because the latter is the total drag, summed over all monitored surfaces including the pressure integrated over the outflow surface. 
 
 The geometry change to the wedge can be seen in the following figure. The shock structure of the flow has changed in order to approach the constraint and lower the total pressure at the outflow.
