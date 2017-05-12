@@ -30,13 +30,14 @@ MARKER_OUTLET= ( outlet, 10000.0 )
 % Marker(s) of the surface where the functional (Cd, Cl, etc.) will be evaluated
 MARKER_MONITORING= (outlet, lower)
 ...
-% Output one-dimensionalized outputs (area averaging)
-ONE_D_OUTPUT=YES
+% Method of one-dimensionalization (AREA, MASSFLOW). Area-weighted average by default.
+% In the current version total pressure, temperature, and Mach are only area-averaged. 
+KIND_ONE_DIMENSIONALIZATION = AREA
 %
 % Marker on which to track one-dimensionalized quantities
 MARKER_OUT_1D  = (outlet)
 ```
-In this example we are using area-averaged quantities at the outflow. The other implemented option is mass-flux averaging. Other methods of one-dimensionalization are available in literature, however they have not been implemented in SU2. It is important to note that the monitored marker must both be specified as the marker to be one-dimensionalized, and in MARKER_MONITORING. If we were starting this problem form scratch, at this point it would be prudent to run the CFD simulation in order to check that it is running as expected - the averaged total pressure along with other one-dimensionalized quantities should be output to the history file. Next we look at the options used to specify a weighted sum of objectives for the gradient calculation:
+In this example we are using area-averaged quantities at the outflow, as this is the kind of one-dimensionalization implemented in the adjoint solver. Mass flux averaging is also available. It is important to note that the monitored marker must both be specified as the marker to be one-dimensionalized, and in MARKER_MONITORING. If we were starting this problem form scratch, at this point it would be prudent to run the CFD simulation in order to check that it is running as expected - the averaged total pressure along with other one-dimensionalized quantities should be output to the history file. Next we look at the options used to specify a weighted sum of objectives for the gradient calculation:
 
 ```
 % Marker(s) of the surface where the functional (Cd, Cl, etc.) will be evaluated
