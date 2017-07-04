@@ -7,6 +7,8 @@ Upon completing this tutorial, the user will be familiar with setting up and run
 
 The intent of this tutorial is to introduce multi-objective, single-point optimization and explain how this can be implemented using SU2. This tutorial uses the same geometry and flow conditions as described in the [inviscid supersonic wedge tutorial problem description](Inviscid Supersonic Wedge#problem-setup).
 
+The capabilities of combining multiple objectives and incorporating penalty functions into the adjoint formulation were developed [here](https://purl.stanford.edu/mm280hp6972). Please cite this work in addition to the most recent SU2 citation listed on the [SU2 home page](http://su2.stanford.edu/) 
+
 ## Resources
 
 The mesh (mesh_wedge_inv_FFD.su2) and solution files (solution_flow.dat, solution_adj_combo.dat) for this tutorial can be found in the "su2code/TestCases" repository under cont_adj_euler/wedge/ and the configuration file (inv_wedge_ROE_multiobj.cfg) can be found in the "su2code/SU2" repository under TestCases/cont_adj_euler/wedge/. 
