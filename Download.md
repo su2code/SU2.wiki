@@ -5,10 +5,12 @@ SU2 is available for download under the GNU Lesser General Public License (LGPL)
 ### SU2 code and Binaries
 Source code tar files are available for download, along with pre-compiled binary executables for selected platforms (Mac/Linux/Windows).
 
-####Binaries
+**Binaries**
+
 The pre-compiled binary executables can be downloaded from http://su2.stanford.edu/download.html.
 
-####From Github
+**From Github**
+
 Using a git client you may clone into the repository. On a Linux/Unix/Mac system with the standard git client, this can be done by executing  
 
 $ git clone https://github.com/su2code/SU2  
