@@ -11,6 +11,7 @@ This guide does not give the details of the implementation and structure of the 
     * [[AD Build]]
     * [[Python Wrapper Build]]
   * [[Windows Installation]]
+  * [[Windows Demo]]
   * [[Cygwin Build for Windows]]
 * [[Input Files]]
   * [[Configuration File]]
