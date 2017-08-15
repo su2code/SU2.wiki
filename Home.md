@@ -1,4 +1,4 @@
-![SU2 Logo](http://su2.stanford.edu/github_wiki/logoSU2_v3.3.jpg)
+![SU2 Logo](https://su2code.github.io/github_wiki/logoSU2_v3.3.jpg)
 
 The SU2 suite is an open-source collection of C++ based software tools for performing Partial Differential Equation (PDE) analysis and solving PDE-constrained optimization problems. The toolset is designed with Computational Fluid Dynamics (CFD) and aerodynamic shape optimization in mind, but is extensible to treat arbitrary sets of governing equations such as potential flow, elasticity, electrodynamics, chemically-reacting flows, and many others. SU2 is under active development by the Aerospace Design Lab (ADL) of the Department of Aeronautics and Astronautics at Stanford University and many members of the [community](http://su2.stanford.edu/develop.html), and is released under an open-source license.
 
