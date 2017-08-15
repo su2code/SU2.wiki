@@ -8,7 +8,7 @@ This guide does not give the details of the implementation and structure of the 
   * [[Build from Source]]
     * [[Simple Build]]
     * [[Parallel Build]]
-    * [[Parallel and CGNS Build]]
+    * [[AD Build]]
   * [[Windows Installation]]
   * [[Cygwin Build for Windows]]
 * [[Input Files]]
