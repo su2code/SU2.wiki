@@ -1,4 +1,4 @@
-The repository for SU2 is being hosted on here on GitHub. As you are likely aware, GitHub is simply an online project hosting service with a very useful web interface and additional tools to aid code development with Git as its backbone. Git is a version control system (VCS) which is similar to SVN, Mercurial, etc., and it helps organize the development of code over time by tracking changes. 
+The repository for SU2 is being hosted on here on GitHub. As you are likely aware, GitHub is simply an online project hosting service with a very useful web interface and additional tools to aid code development with Git as its backbone. Git is a version control system (VCS) that is similar to SVN, Mercurial, etc., and it helps organize the development of code over time by tracking changes. 
 
 To get started, you need to create a personal user account on GitHub (free) and follow the [basic setup instructions](https://help.github.com/articles/set-up-git). These instructions include how to get Git installed on your local machine. To sync up your local settings with GitHub, change the user.email and user.name variables for your local git configuration with
 ```
@@ -7,7 +7,7 @@ git config --global user.name "Your Name"
 ```
 Note that the email address should be the one associated with your GitHub account.
 
-SU2 is an open-source repository that can be found as part of the [**su2code** organization on GitHub](https://github.com/su2code). The web interface is useful for viewing the recent commits to the code, changes to the code over time, documentation and tutorials, or for creating and viewing branches, for instance. To contribute to SU2 directly, an administrator for the project must add you as a member of the developer team with push and pull privileges. However, we encourage all developers to fork the repository and to submit pull requests with their interesting new features that they would like included in the code. We regularly review pull requests as a development team.
+SU2 is an open-source repository that can be found as part of the [**su2code** organization on GitHub](https://github.com/su2code). The web interface is useful for viewing the recent commits to the code, changes to the code over time, documentation and tutorials, or for creating and viewing branches, for instance. To contribute to the SU2 organization repositories directly, an administrator for the project must add you as a member of the developer team with push and pull privileges. However, we encourage all developers to fork the repository and to submit pull requests with their interesting new features that they would like included in the code. We regularly review pull requests as a development team.
 
 Most of the day-to-day development of the code will be done on your local machine at the command line using Git. After setting up Git and gaining access to the SU2 repository, create a local copy of the entire repository on your machine by cloning the version that is hosted on GitHub:
 ```
@@ -26,7 +26,7 @@ Please read the "Code Reviews" section of the wiki before making changes to fami
 
 In the SU2 repository, the master branch represents the latest stable major or minor release (3.0, 3.2.9, etc.), it should only be modified during version releases. Work on the code takes place on the develop branch. When a repository is cloned, all of the branches are as well, and so no additional work is necessary to acquire the development branch. However, you must tell git to switch to the development branch, which can be done with the "checkout" command
  ``` 
- git checkout develop
+ git checkout -b develop origin/develop
  ```
 Now that changes will be on top of the development branch, code changes can be made. This next section describes the steps for creating a pull request. 
 
@@ -36,11 +36,11 @@ Now that changes will be on top of the development branch, code changes can be m
     ```
 Additionally, create a branch with the same name on the SU2 github repository. First, make sure the current SU2 branch is set to develop
 
-![Develop Branch](http://su2.stanford.edu/github_wiki/pr_develop_branch.png)
+![Develop Branch](https://su2code.github.io/github_wiki/pr_develop_branch.png)
 
 then create a new branch with the appropriate name.
 
-![Create Branch](http://su2.stanford.edu/github_wiki/pr_create_branch.png)
+![Create Branch](https://su2code.github.io/github_wiki/pr_create_branch.png)
 
  
 1. Make changes to the existing files (using your favorite text editor or integrated development environment, IDE) or add local files or folders to be tracked and compared against the global repo files.
@@ -73,8 +73,8 @@ Fixes issue 10."
 
 5. This will automatically register on github, and you can use the online API to make a pull request
 
-![Submit Request 1](http://su2.stanford.edu/github_wiki/pr_submit_request_1.png)
+![Submit Request 1](https://su2code.github.io/github_wiki/pr_submit_request_1.png)
 
-![Submit Request 2](http://su2.stanford.edu/github_wiki/pr_submit_request_2.png)
+![Submit Request 2](https://su2code.github.io/github_wiki/pr_submit_request_2.png)
 
 6. Now your code is available for code review!
