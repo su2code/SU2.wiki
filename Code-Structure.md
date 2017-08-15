@@ -1,7 +1,7 @@
 Full details on the class hierarchy and internal structure of the code can be found in the Doxygen documentation for SU2. A brief description for each the major C++ classes is given on this page.
 The objective of this section is to introduce the C++ class structure of SU2 at a high level. The class descriptions below focus on the structure within SU2_CFD (the main component of SU2), but many of the classes are also used in the other modules. Maximizing the flexibility of the code was a fundamental driver for the design of the class architecture, and an overview of it is shown in below. 
 
-![Class Structure General](http://su2.stanford.edu/github_wiki/Class_Structure_General.png)
+![Class Structure General](https://su2code.github.io/github_wiki/class_c_driver__coll__graph.png)
 
 As a starting point, the module SU2_CFD instantiates three basic classes, namely:
 - **CConfig** - Reads and stores the problem configuration, including all options and settings from the input file (extension .cfg).
@@ -18,7 +18,7 @@ CPhysicalGeometry - Constructs the dual mesh structure from the primal mesh. Not
 - **CMultiGridGeometry** - If multigrid is requested, this class automatically creates consecutively coarser meshes from the original input mesh using a control volume agglomeration procedure. These coarse grid levels are then used for multigrid calculations.
 - **CPrimalGrid** and **CDualGrid** - Two classes (see Fig. below) that are used for defining the geometrical characteristics of the primal and dual grids. 
 
-![Class Structure Geometry](http://su2.stanford.edu/github_wiki/Class_Structure_Geometry.png)
+![Class Structure Geometry](https://su2code.github.io/github_wiki/Class_Structure_Geometry.png)
 
 ## CSolver Class
 
@@ -36,7 +36,8 @@ The solver classes call the CVariable class for storing unknowns and other varia
 - **CSysMatrix** - Stores values for the Jacobians of fluxes and source terms in a sparse matrix structure for implicit calculations. It includes various methods for solving a linear system, including Krylov methods such as GMRES and BiCGSTAB, in addition to several preconditioning techniques, such as Jacobi, LU-SGS, or line implicit preconditioning.
 - **CSysVector** - Holds and manipulates vectors needed by the linear solvers in combination with CSysMatrix to store the sparse matrix representation of the Jacobian.
 
-![Class Structure SolVar](http://su2.stanford.edu/github_wiki/Class_Structure_SolVar.png)
+![Class Structure SolVar](https://su2code.github.io/github_wiki/class_c_solver__inherit__graph.png)
+![Class Structure SolVar](https://su2code.github.io/github_wiki/class_c_variable__inherit__graph.png)
 
 ## CNumerics Class
 
@@ -44,4 +45,4 @@ This class discretizes each system of governing equations using the numerical sc
 
 As another example, during a single iteration of an implicit calculation, methods in the CNumerics classes would compute the flux contributions and Jacobians at each node (using the variables stored in the CVariable class). These flux and Jacobian values are transferred back to the CSolver class, and the CSolver class calls routines within CSysMatrix in order to solve the resulting linear system of equations for the solution update. The Fig. below shows a list of the various capabilities in the CNumerics class.
 
-![Class Structure Numerics](http://su2.stanford.edu/github_wiki/Class_Structure_Numerics.png)
+![Class Structure Numerics](https://su2code.github.io/github_wiki/Class_Structure_Numerics.png)
