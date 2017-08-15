@@ -9,6 +9,7 @@ This guide does not give the details of the implementation and structure of the 
     * [[Simple Build]]
     * [[Parallel Build]]
     * [[AD Build]]
+    * [[Python Wrapper Build]]
   * [[Windows Installation]]
   * [[Cygwin Build for Windows]]
 * [[Input Files]]
