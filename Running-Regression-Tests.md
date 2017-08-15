@@ -1,9 +1,8 @@
-The regression tests can be run on your local machine by using the python scripts available in the SU2/TestCases/ directory and the mesh files from the su2code/TestCases repository. 
+The regression tests can be run on your local machine by using the Python scripts available in the SU2/TestCases/ directory and the mesh files from the su2code/TestCases repository. See the [[Test Cases]] page for more information on working with the TestCases repo.
 
-When you are ready to combine your modifications into the develop branch, creating a pull request will automatically run these same regression tests on the Travis-CI system. Your pull request must pass these tests in order to be merged into the develop branch. In the pull request, you will be able to see the state of the tests, and by clicking on links find the details of the test results. 
+When you are ready to combine your modifications into the develop branch, creating a pull request will automatically run these same regression tests on the Travis CI system. Your pull request must pass these tests in order to be merged into the develop branch. In the pull request, you will be able to see the state of the tests, and by clicking on links find the details of the test results. 
 
 If you are working with a forked version of the repository, you can use the following directions to run these same regression tests within your repository rather than within the su2code/ repository. This is preferable if you are not ready to submit your code to the develop branch and just want to run the tests, or if you want to create your own regression tests.
-
  
 1. Modify the travis.yml file in the develop branch to update the ***email address*** and ***repository url***. At this point you can also modify which branch will have the tests run. Commit the change to your fork/develop.
 2. Sign up for Travis CI and allow access to your account. 
