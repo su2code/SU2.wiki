@@ -3,8 +3,10 @@ This set of developer docs is meant to be a very brief overview of the SU2 proje
 The full technical documentation of the code, explaining the structure and details of the source code for developers is generated through our Doxygen documentation. For information about how to use the suite, please take a look at the resources in the [[User Docs]].
 
 Check out the pages below:
-
+* [[Gitting Started]]
+* [[Developing SU2 on GitHub (Internal Developers)]]
+* [[Running Regression Tests]]
+* [[Code Review]]
 * [[Code Structure]]
 * [[Style Guide]]
-* [[Developing SU2 on GitHub (Internal Developers)]]
-* [[Code Review]]
+* [[Advanced AD Techniques]]
