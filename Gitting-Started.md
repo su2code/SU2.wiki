@@ -2,7 +2,7 @@ As you now know, GitHub is the center of all development efforts in SU2.  The su
 
 ## Branching Model
                 
-This list describes the three types of branches on the SU2 repository. You'll want to pick the right one to work with, in order keep the merging process simple.
+We follow [a popular git branching strategy](http://nvie.com/posts/a-successful-git-branching-model/) in order to leverage decentralized development. This list describes the three types of branches on the SU2 repository. You'll want to pick the right one to work with, in order keep the merging process simple.
                 
 - master -- stable, latest release and fixes </li>
 - develop -- current development, generally the branch for you to start with </li>
