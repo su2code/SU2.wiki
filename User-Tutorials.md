@@ -12,6 +12,7 @@ Now, get to work:
 * [[Laminar Flat Plate]]
 * [[Laminar Cylinder]]
 * [[Turbulent Flat Plate]]
+* [[Transitional Flat Plate]]
 * [[Turbulent ONERA M6]]
 * [[Optimal Shape Design of a Transonic Airfoil]]
 * [[Constrained Optimal Shape Design of a Fixed Wing]]
