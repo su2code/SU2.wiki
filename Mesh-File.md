@@ -12,7 +12,7 @@ The SU2 mesh format carries an extension of .su2, and the files are in a readabl
 
 Consider the following simple, 2-D mesh for a square domain consisting of 8 triangular elements. It will be used to explain the .su2 mesh format.
 
-![Square Mesh Example](http://su2.stanford.edu/github_wiki/square.png)
+![Square Mesh Example](https://su2code.github.io/github_wiki/square.png)
 
 **Square Mesh Example: Note that the figure uses Tecplot node and element number (starting at 1).  The node and element numbering for SU2 start at 0.**
 
@@ -96,10 +96,10 @@ First, the number of boundaries, or markers, is specified using the "NMARK=" str
 ### Examples
  Attached here is the simple square mesh from above in .su2 format, along with codes for creating this file in the Python, C++, and Fortran 90 programming languages. These scripts are meant to be examples of how to write .su2 meshes in a few common languages which can be easily modified for creating new meshes: 
 
-- Square mesh: [square.su2](http://su2.stanford.edu/github_wiki/square.su2)
-- Python square mesh generator: [square.py](http://su2.stanford.edu/github_wiki/square.py)
-- C++ square mesh generator: [square.cpp](http://su2.stanford.edu/github_wiki/square.cpp)
-- Fortran 90 square mesh generator: [square.f90](http://su2.stanford.edu/github_wiki/square.f90)
+- Square mesh: [square.su2](https://su2code.github.io/github_wiki/square.su2)
+- Python square mesh generator: [square.py](https://su2code.github.io/github_wiki/square.py)
+- C++ square mesh generator: [square.cpp](https://su2code.github.io/github_wiki/square.cpp)
+- Fortran 90 square mesh generator: [square.f90](https://su2code.github.io/github_wiki/square.f90)
 
 ## CGNS Format
 
