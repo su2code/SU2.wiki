@@ -7,7 +7,7 @@ Source code tar files are available for download, along with pre-compiled binary
 
 **Binaries**
 
-The pre-compiled binary executables can be downloaded from http://su2.stanford.edu/download.html.
+The pre-compiled binary executables can be downloaded from https://su2code.github.io/download.html.
 
 **From Github**
 
